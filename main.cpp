@@ -5,35 +5,19 @@ using namespace std;
 void useronline() {
 
     cout << "Users Online" << endl;
-    cout << "A.) Ben" << endl;
-    cout << "B.) Geli" << endl;
+    cout << "1.) Ben" << endl;
+    cout << "2.) Geli" << endl;
 
     cout << endl;
 
     cout << "Users Offline" << endl;
-    cout << "1. Perla" << endl;
-    cout << "2. Carla" << endl;
+    cout << "3.) Perla" << endl;
+    cout << "4.) Carla" << endl;
 
     cout << endl;
 
     cout << "Total Users Online: 2" << endl;
     cout << "Total Users Offline: 2" << endl;
-}
-
-
-switch(user) {
-
-    case 1:
-        cout << "";
-
-    case 2:
-        cout << "";
-
-    case 3:
-        cout << "";
-    
-    case 4:
-        cout << "";
 }
 
 int main(){
@@ -44,6 +28,7 @@ int main(){
 
 
     string email,pass,name;
+    int user;
 
     cout << "Enter Your Username: ";
     cin >> name;
@@ -60,6 +45,23 @@ int main(){
     useronline();
 
     cout << "Please select your Chatmate: ";
-    cin 
+    cin >> user;
+    cout << enld;
+
+    switch(user){
+
+        case 1:
+            cout << "";
+
+        case 2:
+            cout << "";
+
+        case 3:
+            cout << "";
+
+        case 4:
+            cout << "";
+    }
+
     return 0;
 }
